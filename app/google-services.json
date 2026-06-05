@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "525392230450",
+    "project_id": "smartexpense-85992",
+    "storage_bucket": "smartexpense-85992.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525392230450:android:09db0a1036581ab0d4e42b",
+        "android_client_info": {
+          "package_name": "com.example.smartexpense"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHW7-qhSxhfIAh5vPdhJc9OiDvBcqeIzw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
